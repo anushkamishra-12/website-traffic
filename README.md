@@ -267,3 +267,4 @@ The cleaning log records 20 missing visitor IDs replaced by synthetic placeholde
 4. Recheck KPI consistency after regenerating or modifying data.
 5. Include screenshots or exported evidence of dashboard and query execution in the final submission.
 6. Oracle SQL execution evidence should be added after the Oracle phase is completed.
+# website-traffic
